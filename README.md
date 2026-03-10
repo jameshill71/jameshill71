@@ -1,29 +1,40 @@
 ## Hi, I’m James Hill
 
-I’m a software engineer who enjoys building dependable command-line tools
-with a focus on correctness, clarity, and real-world usability.
+I’m a software engineer focused on building reliable backend tools and
+command-line utilities in Python and C, primarily in Linux environments.
+
+My work emphasizes correctness, clarity, and long-term maintainability.
+I enjoy designing small, well-structured components that solve real
+problems and integrate cleanly into larger systems.
 
 I’m especially interested in:
+
+- Backend services and API design
 - Systems and low-level programming
-- Unix-style CLI design
+- Unix-style CLI tooling
 - Data parsing and transformation
-- Tools that are simple, composable, and easy to maintain
+- Automation and developer tooling
 
 ---
 
 ### What I’ve been working on recently
-- Installable C CLI utilities (weather, dictionary, health-monitor)
+
+- A FastAPI-based dataset dashboard for inspecting and managing CSV datasets
+- CLI tools for log analysis, CSV inspection, and workflow automation
+- Installable C utilities (weather, dictionary, health-monitor)
 - Defensive input validation and safer parsing in C
-- Python tools for CSV inspection and log analysis
-- Improving build workflows with Makefiles and clean install/uninstall targets
+- Improving build workflows using Makefiles and clean install/uninstall targets
 
 ---
 
 ### Technologies
-- **Languages:** C, Python, Bash
-- **Tooling:** gcc, Make, libcurl, json-c
+
+- **Languages:** Python, C, Bash
+- **Frameworks/Libraries:** FastAPI, Pandas
+- **Tooling:** gcc, Make, Git, Docker
 - **Platforms:** Linux (Ubuntu)
 
 ---
 
-I like code that’s boring in the best possible way: predictable, readable, and durable.
+I like code that’s boring in the best possible way: predictable,
+readable, and durable.
